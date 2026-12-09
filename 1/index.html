@@ -9,31 +9,18 @@
   <body>
     <div class="container">
       <div class="row">
-
-        
         <h1>Attractions</h1>
       </div>
       <div id="cards" class="row">
-
-
-
         Loading...
-
       </div>
 
-
-
-
     </div>
-
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
       var cards = document.getElementById('cards');
       
-
-
-
       var requestOptions = {
         method: 'GET',
         redirect: 'follow'
@@ -43,6 +30,7 @@
         .then(response => response.text())
         .then(result => {
           cards.innerHTML = '';
+          
           var jsonObj = JSON.parse(result);
           for (let attraction of jsonObj) {
             var card = `
